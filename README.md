@@ -13,6 +13,7 @@ Only what the timer you set needs, on your computer, while it waits. Nothing of 
 - **Whether something is making a sound** – only how loud the output is; nothing is recorded.
 - **The names and window titles of open programs**, to offer them in a list and to notice when the chosen one closes.
 - **The battery level.**
+- **The file or folder you chose to watch**: the names, sizes and change times of what is in it, to notice when it stops changing. Files are opened only to read their size; their contents are not read.
 
 It then asks Windows to do what you chose. If you turn on “Lower the volume slowly”, it changes the volume and sets it back.
 
@@ -51,6 +52,7 @@ Yalnız kurduğunuz zamanlayıcının gerektirdiği, bilgisayarınızda ve bekle
 - **Bir ses çalıp çalmadığı**: yalnız çıkışın ne kadar yüksek olduğu; kayıt yapılmaz.
 - **Açık programların adları ve pencere başlıkları**: listede sunmak ve seçtiğiniz program kapanınca fark etmek için.
 - **Pil düzeyi.**
+- **İzlemek için seçtiğiniz dosya veya klasör**: değişmeyi bırakınca fark etmek için içindekilerin adı, boyutu ve değişme zamanı. Dosyalar yalnız boyutunu öğrenmek için açılır; içerikleri okunmaz.
 
 Sonra Windows'tan seçtiğiniz işlemi ister. “Sesi yavaşça kıs” açıksa ses düzeyini değiştirir ve eski haline getirir.
 
